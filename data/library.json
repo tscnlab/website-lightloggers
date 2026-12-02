@@ -1,6 +1,6 @@
 {
-  "updated": "2026-11-11",
-  "scope": "Literature on wearable light logger characterisation, reference comparisons, comparisons during wear, and within-unit or between-unit repeatability.",
+  "updated": "2026-12-02",
+  "scope": "Literature on wearable light loggers and UV dosimeters: characterisation, reference comparisons, comparisons during wear, and within-unit or between-unit repeatability.",
   "yearPolicy": "Years follow the checked research records. Some use journal issue year and some online-first year; discrepancies are identified in each record’s notes. Publication year is not the date of testing.",
   "provenance": {
     "researchFiles": [
@@ -11,6 +11,79 @@
     "searchAudit": "data/search-audit.json"
   },
   "studies": [
+    {
+      "id": "august-2026",
+      "title": "Spectral characterization of three wearable electronic ultraviolet radiation dosimeters",
+      "authors": "August et al.",
+      "year": 2026,
+      "doi": "10.1111/php.70085",
+      "url": "https://onlinelibrary.wiley.com/doi/10.1111/php.70085",
+      "fullTextUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13575695/",
+      "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/41789653/",
+      "status": "Peer reviewed",
+      "venue": "photochemistry-photobiology",
+      "devices": [
+        "UVMicrolog",
+        "Wave-band",
+        "Sunsense-Pro"
+      ],
+      "metrics": [
+        "UV"
+      ],
+      "deviceMetrics": {
+        "UVMicrolog": [
+          "UV"
+        ],
+        "Wave-band": [
+          "UV"
+        ],
+        "Sunsense-Pro": [
+          "UV"
+        ]
+      },
+      "setting": "Laboratory",
+      "evidenceType": "Characterisation",
+      "reference": "Traceable monochromator setups at Aalto University and PMOD/WRC Davos; CIE erythema action spectrum.",
+      "protocol": "Two laboratories measured relative spectral responsivity and uncertainty. Spectral mismatch corrections were calculated using simulated solar spectra.",
+      "finding": "UVMicrolog most closely followed the erythema action spectrum. Typical spectral mismatch correction factors were 0.98–1.2, with larger corrections under some simulated solar conditions.",
+      "findings": [
+        {
+          "text": "UVMicrolog most closely followed the erythema action spectrum; Wave-band and Sunsense-Pro showed larger spectral mismatches.",
+          "field": "finding"
+        },
+        {
+          "text": "Typical spectral mismatch correction factors were 0.98–1.2, with larger corrections under some simulated solar conditions.",
+          "field": "correction"
+        }
+      ],
+      "limitations": "Relative spectral characterisation; not an absolute UV-dose accuracy test. Angular and temperature results are reserved for a separate report. The tested Wave-band version required a serial connection.",
+      "access": "Full text",
+      "sourceLocator": "Materials and methods: Characterized devices and Measurement methods and setups; Results: Spectral responsivity, Figures 3–5; Conclusions. Repository PDF pp. 4–8, 11.",
+      "notes": "UV denotes the measured relative spectral response of the dosimeters. Solar-zenith-angle modelling is not a measured cosine-response test. Spectral wavelength coverage is not irradiance dynamic range.",
+      "developerRelationship": {
+        "UVMicrolog": {
+          "category": "Independent",
+          "reason": "Characterisation by Aalto University and PMOD/WRC; no manufacturer author affiliation or device-development role identified.",
+          "sourceUrl": "https://onlinelibrary.wiley.com/doi/10.1111/php.70085",
+          "sourceLocator": "Author affiliations (PDF p. 2); Acknowledgments (PDF p. 11)."
+        },
+        "Wave-band": {
+          "category": "Independent",
+          "reason": "Characterisation by Aalto University and PMOD/WRC; no manufacturer author affiliation or device-development role identified.",
+          "sourceUrl": "https://onlinelibrary.wiley.com/doi/10.1111/php.70085",
+          "sourceLocator": "Author affiliations (PDF p. 2); Acknowledgments (PDF p. 11)."
+        },
+        "Sunsense-Pro": {
+          "category": "Independent",
+          "reason": "Characterisation by Aalto University and PMOD/WRC; no manufacturer author affiliation or device-development role identified.",
+          "sourceUrl": "https://onlinelibrary.wiley.com/doi/10.1111/php.70085",
+          "sourceLocator": "Author affiliations (PDF p. 2); Acknowledgments (PDF p. 11)."
+        }
+      },
+      "provenance": {
+        "sourceLocator": "Publisher full text and CC BY repository PDF inspected 2 December 2026."
+      }
+    },
     {
       "id": "gemici-2026",
       "title": "Scene-based field validation of wearable light loggers",
@@ -1227,6 +1300,48 @@
           "sourceUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6607467/",
           "sourceLocator": "Methods: calibration; Results: light-source classification and calibrated visible/circadian measurements."
         }
+      }
+    },
+    {
+      "id": "kwon-2019",
+      "title": "Miniaturized, light-adaptive, wireless dosimeters autonomously monitor exposure to electromagnetic radiation",
+      "authors": "Kwon et al.",
+      "year": 2019,
+      "doi": "10.1126/sciadv.aay2462",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6910837/",
+      "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/31853499/",
+      "status": "Peer reviewed",
+      "venue": "science-advances",
+      "devices": [
+        "Three-channel UVA/blue/IR dosimeter"
+      ],
+      "metrics": [
+        "UV"
+      ],
+      "deviceMetrics": {
+        "Three-channel UVA/blue/IR dosimeter": [
+          "UV"
+        ]
+      },
+      "setting": "Laboratory + field",
+      "evidenceType": "Characterisation",
+      "reference": "Solarmeter Sensitive UVA Meter; irradiance readings integrated to obtain reference UVA exposure dose.",
+      "protocol": "Solar-noon calibration of accumulation-mode dosimeters, followed by UVA, blue and infrared logging with a three-channel Bluetooth prototype.",
+      "finding": "The three-channel prototype recorded cumulative UVA exposure alongside blue and infrared exposure. UVA calibration used a reference photometer; Figure 5 demonstrates dose logging through the day.",
+      "limitations": "The UVA channel has a reported peak response at 380 nm. Quantitative blue-channel results are not assigned to UVA; the three-channel field example used one device.",
+      "access": "Full text",
+      "sourceLocator": "Multichannel dosimeters for wavelengths in the UVA, blue, and IR regions of the solar spectrum, Figure 5 (pp. 7–8); Calibration of outdoor dosimeters (p. 8).",
+      "notes": "Included for the identifiable research platform and UVA calibration. UVA exposure dose is not erythemally weighted dose. Blue-channel accuracy and range tests do not establish UV accuracy or range.",
+      "developerRelationship": {
+        "Three-channel UVA/blue/IR dosimeter": {
+          "category": "Developer involved",
+          "reason": "Authors designed and tested the platform; two authors disclose cofounding Wearifi.",
+          "sourceUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6910837/",
+          "sourceLocator": "Author contributions and Competing interests, p. 9."
+        }
+      },
+      "provenance": {
+        "sourceLocator": "PMC full text and published PDF inspected 2 December 2026."
       }
     },
     {
@@ -2635,6 +2750,123 @@
         }
       },
       "manufacturerGroup": "Vivior"
+    },
+    {
+      "id": "uvmicrolog",
+      "name": "UVMicrolog",
+      "maker": "SgLux",
+      "manufacturerGroup": "SgLux",
+      "deviceType": "Commercial model",
+      "family": "UV dosimeters",
+      "form": "Wearable dosimeter",
+      "description": "Erythemally weighted UV irradiance.",
+      "aliases": [
+        "ultraviolet dosimeter"
+      ],
+      "typeSourceStudyIds": [
+        "august-2026"
+      ],
+      "reportedOutputs": {
+        "UV": {
+          "status": "yes",
+          "sources": [
+            {
+              "studyId": "august-2026",
+              "url": "https://onlinelibrary.wiley.com/doi/10.1111/php.70085",
+              "locator": "Characterized devices, PDF p. 4."
+            }
+          ],
+          "note": "Erythemally weighted UV irradiance."
+        }
+      }
+    },
+    {
+      "id": "wave-band",
+      "name": "Wave-band",
+      "maker": "Scienterra",
+      "manufacturerGroup": "Scienterra",
+      "deviceType": "Research device",
+      "family": "UV dosimeters",
+      "form": "Wearable dosimeter",
+      "description": "Development version tested with a serial computer connection.",
+      "aliases": [
+        "ultraviolet dosimeter"
+      ],
+      "typeSourceStudyIds": [
+        "august-2026"
+      ],
+      "reportedOutputs": {
+        "UV": {
+          "status": "yes",
+          "sources": [
+            {
+              "studyId": "august-2026",
+              "url": "https://onlinelibrary.wiley.com/doi/10.1111/php.70085",
+              "locator": "Characterized devices, PDF p. 4."
+            }
+          ],
+          "note": "Development version tested with a serial computer connection."
+        }
+      },
+      "versionNote": "Development version tested with a serial computer connection."
+    },
+    {
+      "id": "sunsense-pro",
+      "name": "Sunsense-Pro",
+      "maker": "Sunsense AS",
+      "manufacturerGroup": "Sunsense AS",
+      "deviceType": "Commercial model",
+      "family": "UV dosimeters",
+      "form": "Wearable dosimeter",
+      "description": "Wearable UV dosimeter with Bluetooth data streaming.",
+      "aliases": [
+        "ultraviolet dosimeter"
+      ],
+      "typeSourceStudyIds": [
+        "august-2026"
+      ],
+      "reportedOutputs": {
+        "UV": {
+          "status": "yes",
+          "sources": [
+            {
+              "studyId": "august-2026",
+              "url": "https://onlinelibrary.wiley.com/doi/10.1111/php.70085",
+              "locator": "Characterized devices, PDF p. 4."
+            }
+          ],
+          "note": "Wearable UV dosimeter with Bluetooth data streaming."
+        }
+      }
+    },
+    {
+      "id": "northwestern-three-channel-dosimeter",
+      "name": "Three-channel UVA/blue/IR dosimeter",
+      "maker": "Northwestern University",
+      "manufacturerGroup": "Northwestern University",
+      "deviceType": "Research device",
+      "family": "Accumulation-mode dosimeters",
+      "form": "Wearable dosimeter",
+      "description": "Accumulation-mode UVA, blue and infrared dosimeter; UVA channel peaks at 380 nm.",
+      "aliases": [
+        "ultraviolet dosimeter"
+      ],
+      "typeSourceStudyIds": [
+        "kwon-2019"
+      ],
+      "reportedOutputs": {
+        "UV": {
+          "status": "yes",
+          "sources": [
+            {
+              "studyId": "kwon-2019",
+              "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6910837/",
+              "locator": "Multichannel dosimeters, pp. 7–8; Figure 5."
+            }
+          ],
+          "note": "Accumulation-mode UVA, blue and infrared dosimeter; UVA channel peaks at 380 nm."
+        }
+      }
     }
   ],
   "venues": {

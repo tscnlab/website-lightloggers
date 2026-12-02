@@ -63,7 +63,7 @@ def build_site():
     replacements = {
         "DEVICE_COUNT": len(devices), "STUDY_COUNT": len(studies), "METRIC_COUNT": len(metrics),
         "UPDATED": date.fromisoformat(library["updated"]).strftime("%d %b %Y"),
-        "METRIC_OPTIONS": "".join(f'<option value="{html.escape(m)}">{label}</option>' for m, label in [("Illuminance", "Photopic illuminance"), ("Melanopic EDI", "Melanopic EDI"), ("Angular response", "Angle dependence")]),
+        "METRIC_OPTIONS": "".join(f'<option value="{html.escape(m)}">{label}</option>' for m, label in [("Illuminance", "Photopic illuminance"), ("Melanopic EDI", "Melanopic EDI"), ("UV", "Ultraviolet (UV)"), ("Angular response", "Angle dependence")]),
         "SUBMISSION_EMAIL": html.escape(config["submissionEmail"]),
         "LIBRARY_JSON": js_json(library), "CONFIG_JSON": js_json(config),
     }

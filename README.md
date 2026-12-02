@@ -59,7 +59,7 @@ The inventory and About page open the reader in a modal iframe, preserving the c
 
 The reader uses the vendored Mozilla PDF.js distribution. Normal Quarto builds need no PDF extraction software or network access. To index a newly selected passage, install PyMuPDF and use `scripts/index-source-pdf.py`; inspect the rendered highlight before committing it. Keep abstract-only locators labelled and never infer missing page numbers.
 
-All 28 indexed papers have PDFs under `sources/`. Authors, original URLs, available reuse terms and the provenance of files supplied by the site owner are recorded in the source manifest and `sources/README.md`. Owner-supplied files retain their original copyright notices; their inclusion does not assert a new reuse licence. PDF.js is Apache-2.0, version recorded in `assets/vendor/pdfjs/VERSION`.
+All 30 indexed papers have PDFs under `sources/`. Authors, original URLs, available reuse terms and the provenance of files supplied by the site owner are recorded in the source manifest and `sources/README.md`. Owner-supplied files retain their original copyright notices; their inclusion does not assert a new reuse licence. PDF.js is Apache-2.0, version recorded in `assets/vendor/pdfjs/VERSION`.
 
 ## ENLIGHT wizard
 

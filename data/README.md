@@ -16,5 +16,9 @@ The current library merges LYS with LYS Button, restricts the Pilehchi-Ha CCT
 endpoint to lido/OcuWEAR, and labels access and evidence types explicitly.
 Device illustration metadata is not used or displayed on the website.
 
-No source PDF or full article is redistributed in this bundle. Citation metadata,
-source URLs and concise original paraphrases support inspection of the originals.
+Source PDFs are hosted under `sources/`. `source-evidence.json` records their
+provenance, reuse terms, exact-file hashes and highlighted passages.
+
+The inventory includes photopic illuminance, melanopic EDI and UV measurements.
+UV passages specify the wavelength band and weighting; spectral characterisation
+does not by itself establish absolute-dose accuracy, dynamic range or angular response.

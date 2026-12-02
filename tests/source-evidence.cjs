@@ -74,3 +74,19 @@ test('combined metric columns distinguish output only from examined',()=>{
   assert.equal(indicator('SpectraWear','Illuminance','metric').status,'examined');
   assert.equal(indicator('lido','Melanopic EDI','metric',library.studies.filter(s=>s.id==='stampfli-2023')).status,'examined');
 });
+
+test('UV evidence stays separate from photometry and unreported property tests',()=>{
+  const pairs=filterPairs(library,{metric:'UV'});
+  assert.deepEqual([...new Set(pairs.map(p=>p.study.id))].sort(),['august-2026','kwon-2019']);
+  assert.equal(pairs.length,4);
+  for(const name of pairs.map(p=>p.device.name)){
+    assert.equal(indicator(name,'UV','metric').status,'examined');
+    assert.equal(indicator(name,'Illuminance','metric').status,'none');
+    assert.equal(indicator(name,'Melanopic EDI','metric').status,'none');
+    for(const property of ['Accuracy','Dynamic range','Angular response'])assert.equal(indicator(name,property).status,'none');
+  }
+  assert.equal(library.devices.find(d=>d.name==='Wave-band').deviceType,'Research device');
+  assert.equal(library.studies.find(s=>s.id==='kwon-2019').developerRelationship['Three-channel UVA/blue/IR dosimeter'].category,'Developer involved');
+  assert.equal(filterPairs(library,{metric:'UV',type:'Commercial model'}).length,2);
+  assert.equal(filterPairs(library,{metric:'UV',type:'Research device'}).length,2);
+});

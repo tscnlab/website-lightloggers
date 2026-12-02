@@ -19,7 +19,7 @@
       });
     });
   }
-  const columns = [['Illuminance','Photopic illuminance','metric'],['Melanopic EDI','Melanopic EDI','metric'],['Accuracy','Accuracy','property'],['Dynamic range','Measurement range','property'],['Angular response','Angle dependence','property']];
+  const columns = [['Illuminance','Photopic illuminance','metric'],['Melanopic EDI','Melanopic EDI','metric'],['UV','UV','metric'],['Accuracy','Accuracy','property'],['Dynamic range','Measurement range','property'],['Angular response','Angle dependence','property']];
   const relationship = (study, name) => study.developerRelationship?.[name] || {category:'Unclear',reason:'Not assessed.'};
   const relationshipClass = label => label==='Developer involved'?'developer':'study';
   function coverageStudies(studies, name, metric) {
@@ -105,12 +105,12 @@
     const checkCell=(metric,label,kind)=>{
       const result=indicatorEvidence(library,evidence,device,studies,metric,kind);
       const meaning=result.status==='examined'?'Examined':result.status==='output'?'Output available; not examined in these studies':'No examination indexed';
-      const tooltip=[`${label}: ${meaning}`,...result.studies.map(s=>`${s.authors} (${s.year})${kind==='property'?': '+sourcePassages(evidence,s.id,device.name,metric).map(p=>p.scope || p.label).filter(Boolean).join('; '):''}`)].join('\n');
+      const tooltip=[`${label}: ${meaning}`,...result.studies.map(s=>`${s.authors} (${s.year})${kind==='property'||metric==='UV'?': '+unique(sourcePassages(evidence,s.id,device.name,metric).map(p=>p.scope || p.label).filter(Boolean)).join('; '):''}`)].join('\n');
       const symbol=result.status==='examined'?'✓':result.status==='output'?'●':'—';
       return `<span class="metric-check-cell ${kind}" data-label="${label}" data-metric="${escape(metric)}">${result.status==='none'?`<span class="no-check" title="${escape(tooltip)}" aria-label="${escape(tooltip)}">—</span>`:`<button type="button" class="metric-indicator ${result.status==='examined'?'confirmed-check':'output-only'}" data-evidence-device="${escape(device.id)}" data-evidence-key="${escape(metric)}" data-evidence-kind="${kind}" aria-label="${escape(tooltip)}" title="${escape(tooltip)}">${symbol}<span class="metric-tooltip" aria-hidden="true">${escape(tooltip)}</span></button>`}</span>`;
     };
     const checks=columns.map(([m,l,k])=>checkCell(m,l,k)).join('');
-    return `<details class="device-record" id="device-${escape(device.id)}"><summary><div><h3 class="device-name">${escape(device.name)}</h3>${state.sort!=='manufacturer'?`<span class="device-maker">${escape(device.manufacturerGroup || device.maker)}</span>`:''}</div><span class="device-count"><span>${plural(studies.length,'study')}</span><span class="study-squares" aria-label="${plural(studies.length,'study')}">${squares}</span></span><span class="coverage-grid">${checks}</span></summary><div class="device-studies"><p class="device-note">${escape(device.deviceType)}</p>${studies.map(s=>studyRecord(s,device)).join('')}</div></details>`;
+    return `<details class="device-record" id="device-${escape(device.id)}"><summary><div><h3 class="device-name">${escape(device.name)}</h3>${state.sort!=='manufacturer'?`<span class="device-maker">${escape(device.manufacturerGroup || device.maker)}</span>`:''}</div><span class="device-count"><span>${plural(studies.length,'study')}</span><span class="study-squares" aria-label="${plural(studies.length,'study')}">${squares}</span></span><span class="coverage-grid">${checks}</span></summary><div class="device-studies"><p class="device-note">${escape(device.deviceType)}${device.versionNote?' · '+escape(device.versionNote):''}</p>${studies.map(s=>studyRecord(s,device)).join('')}</div></details>`;
   }
   function listHeading() {
     return `<div class="list-heading"><span>Device</span><span>Studies</span><div class="coverage-grid">${columns.map(([m,l,k])=>`<span class="${k}">${l}</span>`).join('')}</div><span></span></div>`;

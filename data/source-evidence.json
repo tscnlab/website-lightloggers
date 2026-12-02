@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-11-11",
+  "updated": "2026-12-02",
   "studies": {
     "gemici-2026": {
       "document": {
@@ -2874,6 +2874,335 @@
               ]
             ]
           }
+        }
+      ]
+    },
+    "august-2026": {
+      "document": {
+        "url": "https://onlinelibrary.wiley.com/doi/10.1111/php.70085",
+        "pdfUrl": "https://aaltodoc.aalto.fi/server/api/core/bitstreams/827291ef-b5f9-4b13-94c5-6aade6f96753/content",
+        "pdfPath": "sources/august-2026.pdf",
+        "sha256": "66fda62016db628a54df38b49f1767f6938383024489613d9141f7844e0c1f08",
+        "pages": 12,
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "edition": "Published paper"
+      },
+      "passages": [
+        {
+          "id": "devices",
+          "label": "Characterized devices",
+          "locator": "Characterized devices · PDF p. 4",
+          "quote": "Three commercially available wearable UV dosimeters",
+          "fields": [
+            "output"
+          ],
+          "metrics": [],
+          "properties": [],
+          "devices": [
+            "UVMicrolog",
+            "Wave-band",
+            "Sunsense-Pro"
+          ],
+          "scope": "UV output and tested device versions",
+          "pdf": {
+            "page": 4,
+            "rects": [
+              [
+                0.076654,
+                0.395252,
+                0.411855,
+                0.167697
+              ],
+              [
+                0.515477,
+                0.062925,
+                0.411859,
+                0.450175
+              ],
+              [
+                0.515478,
+                0.511566,
+                0.411854,
+                0.20093
+              ]
+            ]
+          },
+          "url": "https://aaltodoc.aalto.fi/server/api/core/bitstreams/827291ef-b5f9-4b13-94c5-6aade6f96753/content#page=4"
+        },
+        {
+          "id": "setup-aalto",
+          "label": "Measurement methods and setups · Aalto",
+          "locator": "Measurement methods and setups · Aalto · PDF p. 5",
+          "quote": "The selected UV dosimeters",
+          "fields": [
+            "protocol",
+            "reference"
+          ],
+          "metrics": [],
+          "properties": [],
+          "devices": [
+            "UVMicrolog",
+            "Wave-band",
+            "Sunsense-Pro"
+          ],
+          "scope": "UV relative spectral responsivity",
+          "pdf": {
+            "page": 5,
+            "rects": [
+              [
+                0.515476,
+                0.345403,
+                0.411826,
+                0.134465
+              ],
+              [
+                0.515464,
+                0.478333,
+                0.41185,
+                0.368538
+              ]
+            ]
+          },
+          "url": "https://aaltodoc.aalto.fi/server/api/core/bitstreams/827291ef-b5f9-4b13-94c5-6aade6f96753/content#page=5"
+        },
+        {
+          "id": "setup-davos",
+          "label": "Measurement methods and setups · Davos",
+          "locator": "Measurement methods and setups · Davos · PDF p. 6",
+          "quote": "At Davos",
+          "fields": [
+            "protocol",
+            "reference"
+          ],
+          "metrics": [],
+          "properties": [],
+          "devices": [
+            "UVMicrolog",
+            "Wave-band",
+            "Sunsense-Pro"
+          ],
+          "scope": "UV relative spectral responsivity",
+          "pdf": {
+            "page": 6,
+            "rects": [
+              [
+                0.076667,
+                0.827277,
+                0.411833,
+                0.117848
+              ],
+              [
+                0.515471,
+                0.395252,
+                0.41186,
+                0.167697
+              ],
+              [
+                0.515459,
+                0.561415,
+                0.411826,
+                0.218991
+              ]
+            ]
+          },
+          "url": "https://aaltodoc.aalto.fi/server/api/core/bitstreams/827291ef-b5f9-4b13-94c5-6aade6f96753/content#page=6"
+        },
+        {
+          "id": "spectral",
+          "label": "Spectral responsivity · Figures 3–5",
+          "locator": "Spectral responsivity · Figures 3–5 · PDF p. 7",
+          "quote": "The normalized spectral responsivities",
+          "fields": [
+            "finding"
+          ],
+          "metrics": [
+            "UV"
+          ],
+          "properties": [],
+          "devices": [
+            "UVMicrolog",
+            "Wave-band",
+            "Sunsense-Pro"
+          ],
+          "scope": "UV spectral responsivity against the erythema action spectrum",
+          "pdf": {
+            "page": 7,
+            "rects": [
+              [
+                0.515458,
+                0.445101,
+                0.411876,
+                0.151081
+              ],
+              [
+                0.515458,
+                0.594648,
+                0.411841,
+                0.101232
+              ],
+              [
+                0.515458,
+                0.694346,
+                0.411841,
+                0.217546
+              ]
+            ]
+          },
+          "url": "https://aaltodoc.aalto.fi/server/api/core/bitstreams/827291ef-b5f9-4b13-94c5-6aade6f96753/content#page=7"
+        },
+        {
+          "id": "spectral-wave-sunsense",
+          "label": "Wave-band and Sunsense-Pro spectral response",
+          "locator": "Wave-band and Sunsense-Pro spectral response · PDF p. 8",
+          "quote": "For Sunsense",
+          "fields": [
+            "finding"
+          ],
+          "metrics": [
+            "UV"
+          ],
+          "properties": [],
+          "devices": [
+            "Wave-band",
+            "Sunsense-Pro"
+          ],
+          "scope": "UV spectral responsivity against the erythema action spectrum",
+          "pdf": {
+            "page": 8,
+            "rects": [
+              [
+                0.076667,
+                0.611264,
+                0.411866,
+                0.300628
+              ],
+              [
+                0.076667,
+                0.910358,
+                0.411823,
+                0.034766
+              ],
+              [
+                0.515471,
+                0.611264,
+                0.411841,
+                0.20093
+              ]
+            ]
+          },
+          "url": "https://aaltodoc.aalto.fi/server/api/core/bitstreams/827291ef-b5f9-4b13-94c5-6aade6f96753/content#page=8"
+        },
+        {
+          "id": "corrections",
+          "label": "Conclusions · Spectral mismatch correction",
+          "locator": "Conclusions · Spectral mismatch correction · PDF p. 11",
+          "quote": "Typical correction",
+          "fields": [
+            "correction"
+          ],
+          "metrics": [
+            "UV"
+          ],
+          "properties": [],
+          "devices": [
+            "UVMicrolog",
+            "Wave-band",
+            "Sunsense-Pro"
+          ],
+          "scope": "Erythemal spectral mismatch corrections calculated from simulated solar spectra",
+          "pdf": {
+            "page": 11,
+            "rects": [
+              [
+                0.076667,
+                0.096157,
+                0.411843,
+                0.250779
+              ]
+            ]
+          },
+          "url": "https://aaltodoc.aalto.fi/server/api/core/bitstreams/827291ef-b5f9-4b13-94c5-6aade6f96753/content#page=11"
+        }
+      ]
+    },
+    "kwon-2019": {
+      "document": {
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6910837/",
+        "pdfUrl": "https://pmc-oa-opendata.s3.amazonaws.com/PMC6910837.1/PMC6910837.1.pdf",
+        "pdfPath": "sources/kwon-2019.pdf",
+        "sha256": "4f8853aec01f4579223387d3a12716b4ccec93fad957d884458b4b1d946c0bd5",
+        "pages": 9,
+        "license": "CC BY-NC 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-nc/4.0/",
+        "edition": "Published paper"
+      },
+      "passages": [
+        {
+          "id": "uva-calibration",
+          "label": "Calibration of outdoor dosimeters",
+          "locator": "Calibration of outdoor dosimeters · PDF p. 8",
+          "quote": "UVA photometers",
+          "fields": [
+            "protocol",
+            "reference"
+          ],
+          "metrics": [
+            "UV"
+          ],
+          "properties": [],
+          "devices": [
+            "Three-channel UVA/blue/IR dosimeter"
+          ],
+          "scope": "UVA exposure-dose calibration against a photometer",
+          "pdf": {
+            "page": 8,
+            "rects": [
+              [
+                0.510097,
+                0.21934,
+                0.43297,
+                0.137184
+              ]
+            ]
+          },
+          "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC6910837.1/PMC6910837.1.pdf#page=8"
+        },
+        {
+          "id": "uva-dose",
+          "label": "Multichannel dosimeters · Figure 5",
+          "locator": "Multichannel dosimeters · Figure 5 · PDF p. 8",
+          "quote": "Data collected under these conditions",
+          "fields": [
+            "finding",
+            "output"
+          ],
+          "metrics": [
+            "UV"
+          ],
+          "properties": [],
+          "devices": [
+            "Three-channel UVA/blue/IR dosimeter"
+          ],
+          "scope": "UVA exposure-dose logging",
+          "pdf": {
+            "page": 8,
+            "rects": [
+              [
+                0.060606,
+                0.076374,
+                0.432986,
+                0.25103
+              ],
+              [
+                0.060602,
+                0.323735,
+                0.43297,
+                0.236476
+              ]
+            ]
+          },
+          "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC6910837.1/PMC6910837.1.pdf#page=8"
         }
       ]
     }

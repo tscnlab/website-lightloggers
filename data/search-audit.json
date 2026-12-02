@@ -260,14 +260,6 @@
       "sourceInspected": "Full text"
     },
     {
-      "citation": "Kwon et al. (2019). Miniaturized, light-adaptive, wireless dosimeters autonomously monitor exposure to electromagnetic radiation",
-      "doi": "10.1126/sciadv.aay2462",
-      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6910837/",
-      "decision": "Outside narrowed scope",
-      "reason": "No extracted direct test of photopic illuminance, melanopic EDI or angle dependence. Classification-only and other-endpoint records are excluded from this directory.",
-      "sourceInspected": "Full text"
-    },
-    {
       "citation": "Ye et al. (2019). Discrimination of indoor versus outdoor environmental state with machine learning algorithms in myopia observational studies",
       "doi": "10.1186/s12967-019-2057-2",
       "url": "https://link.springer.com/article/10.1186/s12967-019-2057-2",
@@ -279,8 +271,8 @@
       "citation": "Heo et al. (2018). Wireless, battery-free, flexible, miniaturized dosimeters monitor exposure to solar radiation and to light for phototherapy",
       "doi": "10.1126/scitranslmed.aau1643",
       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6361379/",
-      "decision": "Outside narrowed scope",
-      "reason": "No extracted direct test of photopic illuminance, melanopic EDI or angle dependence. Classification-only and other-endpoint records are excluded from this directory.",
+      "decision": "Awaiting source indexing",
+      "reason": "Relevant under expanded UV scope: identifiable mm-NFC research dosimeters calibrated against UVA and UVB photometers, with comparisons during wear. Source PDF and model-specific passages still require indexing.",
       "sourceInspected": "Full text"
     },
     {
@@ -311,8 +303,8 @@
       "citation": "Duncan et al. (1995). The development of personal dosimeters for use in the visible and ultraviolet wavelengths regions. The Salisbury Eye Evaluation Team.",
       "doi": "10.1111/j.1751-1097.1995.tb05244.x",
       "url": "https://pubmed.ncbi.nlm.nih.gov/7638275/",
-      "decision": "Outside narrowed scope",
-      "reason": "No extracted direct test of photopic illuminance, melanopic EDI or angle dependence. Classification-only and other-endpoint records are excluded from this directory.",
+      "decision": "Awaiting full-text check",
+      "reason": "Reopened after UV was added to the scope. Inspect original device characterisation and exact UV endpoints before inclusion.",
       "sourceInspected": "Abstract"
     },
     {
@@ -381,9 +373,15 @@
     "uniqueBibliographicRecords": 733,
     "titlePrefilterRetained": 361,
     "titlePrefilterOmitted": 372,
-    "includedPapers": 28,
-    "deviceEntries": 29,
-    "otherCandidateRecords": 40
+    "includedPapers": 30,
+    "deviceEntries": 33,
+    "otherCandidateRecords": 39
   },
-  "titlePrefilterRegex": "light|illumin|dosimet|clouclip|mylyt|daysimet|spectrace|spectrawear|kronowise|actlumus|ocuwear"
+  "titlePrefilterRegex": "light|illumin|dosimet|clouclip|mylyt|daysimet|spectrace|spectrawear|kronowise|actlumus|ocuwear",
+  "scopeUpdates": [
+    {
+      "date": "2026-12-02",
+      "change": "Added UV irradiance and exposure dose, including spectral characterisation. Added August 2026 and re-screened previously excluded UV candidates; Kwon 2019 included. Anonymous models remain excluded."
+    }
+  ]
 }

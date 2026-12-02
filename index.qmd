@@ -1,6 +1,6 @@
 ---
 pagetitle: "Wearable light logger inventory · Translational Sensory & Circadian Neuroscience Unit"
-description: "Find published validation studies of wearable light loggers: photopic illuminance, melanopic EDI and angle dependence."
+description: "Find published studies of wearable light loggers and UV dosimeters: photopic illuminance, melanopic EDI, ultraviolet exposure and device performance."
 open-graph:
   title: "Wearable light logger inventory"
 twitter-card:

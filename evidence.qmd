@@ -71,13 +71,15 @@ Browse devices by manufacturer, or sort by number of studies or device name. Sea
 
 Each square represents one study, including reference comparisons, comparisons during wear and repeatability studies. Squares wrap after five. Orange hatching identifies developer involvement. Open a device to see its papers and summaries.
 
-For **photopic illuminance** and **melanopic EDI**, a green check means the measurement was examined in a matching study. An orange dot means the device provides that output but it was not examined in those studies. Hover over a symbol, or select it, to see the relevant papers.
+For **photopic illuminance**, **melanopic EDI** and **UV**, a green check means the measurement was examined in a matching study. An orange dot means the device provides that output but it was not examined in those studies. Hover over a symbol, or select it, to see the relevant papers.
+
+**UV** covers ultraviolet irradiance and exposure dose. Source sections identify the wavelength band and weighting, such as UVA or erythemally weighted UV. Spectral-response studies are included alongside calibration and comparison studies.
 
 The three property columns identify tests of **accuracy** against a reference instrument, **measurement range** (linearity, detection limits or saturation), and **angle dependence**. The source links specify which measurement and model were tested. A check marks a test, not a passing grade.
 
 ## The collection
 
-The directory includes laboratory characterisation, comparisons with reference instruments, cross-device comparisons during wear, and comparisons within or between units of the same model. Devices are grouped by manufacturer or research developer, with commercial models and research devices identified separately. LYS and LYS Button share one entry.
+The directory includes wearable light loggers and UV dosimeters studied through laboratory characterisation, comparisons with reference instruments, cross-device comparisons during wear, and comparisons within or between units of the same model. Devices are grouped by manufacturer or research developer, with commercial models and research devices identified separately. LYS and LYS Button share one entry.
 
 Papers were found through Europe PMC, searches for named devices and reference lists. Each entry links to the original publication, its DOI and PubMed where available.
 

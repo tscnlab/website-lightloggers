@@ -2,10 +2,12 @@
 
 These are original, unmodified paper files. The inventory serves them from GitHub Pages in an embedded PDF.js reader. The reader has no download or print controls; the public repository and static file URLs remain accessible.
 
-All 28 indexed studies have a hosted PDF. Citation metadata, source provenance and exact-file SHA-256 hashes are in `data/library.json` and `data/source-evidence.json`. All copyrights and author rights remain with their owners.
+All 30 indexed studies have a hosted PDF. Citation metadata, source provenance and exact-file SHA-256 hashes are in `data/library.json` and `data/source-evidence.json`. All copyrights and author rights remain with their owners.
 
 | Paper | File / edition | Reuse terms or provenance | Source |
 | --- | --- | --- | --- |
+| [August et al. (2026)](https://doi.org/10.1111/php.70085) | [Published paper with repository cover](august-2026.pdf) | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) | [Original PDF](https://aaltodoc.aalto.fi/server/api/core/bitstreams/827291ef-b5f9-4b13-94c5-6aade6f96753/content) |
+| [Kwon et al. (2019)](https://doi.org/10.1126/sciadv.aay2462) | [Published paper](kwon-2019.pdf) | [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/) | [Original PDF](https://pmc-oa-opendata.s3.amazonaws.com/PMC6910837.1/PMC6910837.1.pdf) |
 | [Gemici et al. (2026)](https://arxiv.org/abs/2606.20719) | [Published paper](gemici-2026.pdf) | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) | [Original PDF](https://arxiv.org/pdf/2606.20719) |
 | [Kore et al. (2026)](https://www.nature.com/articles/s44323-026-00088-y) | [Published paper](kore-2026.pdf) | [CC BY-NC-ND 4.0](https://creativecommons.org/licenses/by-nc-nd/4.0/) | [Original PDF](https://pmc-oa-opendata.s3.amazonaws.com/PMC13385892.1/PMC13385892.1.pdf) |
 | [Pilehchi-Ha et al. (2026)](https://www.medrxiv.org/content/10.64898/2026.10.06.26364836v1) | [Published paper](pilehchiha-2026.pdf) | [CC BY-NC-ND 4.0](https://creativecommons.org/licenses/by-nc-nd/4.0/) | [Original PDF](https://www.medrxiv.org/content/medrxiv/early/2026/10/07/2026.10.06.26364836.full.pdf) |

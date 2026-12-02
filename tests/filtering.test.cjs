@@ -175,8 +175,8 @@ test('LYS and LYS Button share one catalogue entry', () => {
   assert.ok(!library.devices.some(d => d.id === 'lys'));
 });
 
-test('only the three requested measurement categories remain', () => {
-  for(const s of library.studies)assert.ok(s.metrics.every(m=>['Illuminance','Melanopic EDI','Angular response'].includes(m)));
+test('measurement categories include UV and retain the excluded-paper decisions', () => {
+  for(const s of library.studies)assert.ok(s.metrics.every(m=>['Illuminance','Melanopic EDI','UV','Angular response'].includes(m)));
   for(const id of ['flynn-2014','dharani-2012','ye-2019','rhudy-2020','liu-2026','okudaira-1983'])assert.ok(!library.studies.some(s=>s.id===id));
 });
 
